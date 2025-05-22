@@ -10,7 +10,7 @@ import { render, screen, waitFor, within } from '../../../../test/test_utils';
 import { Monitoring } from '../index';
 import * as useMonitoringExports from '../use_monitoring';
 import { APIProvider } from '../../../apis/api_provider';
-import { applicationServiceMock, chromeServiceMock } from '../../../../../../src/core/public/mocks';
+import { applicationServiceMock, chromeServiceMock } from 'opensearch-dashboards/public/mocks';
 import { navigationPluginMock } from '../../../../../../src/plugins/navigation/public/mocks';
 
 jest.mock('../../../../../../src/plugins/opensearch_dashboards_react/public', () => {

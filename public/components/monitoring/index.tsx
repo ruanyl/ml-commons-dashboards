@@ -15,9 +15,9 @@ import {
 import React, { useState, useRef, useCallback } from 'react';
 import { FormattedMessage } from '@osd/i18n/react';
 
+import { ApplicationStart, ChromeStart } from 'opensearch-dashboards/public';
 import { ModelDeploymentProfile } from '../../apis/profile';
 import { PreviewPanel } from '../preview_panel';
-import { ApplicationStart, ChromeStart } from '../../../../../src/core/public';
 import { NavigationPublicPluginStart } from '../../../../../src/plugins/navigation/public';
 
 import { ModelDeploymentItem, ModelDeploymentTable } from './model_deployment_table';

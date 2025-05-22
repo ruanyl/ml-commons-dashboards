@@ -10,7 +10,7 @@ import {
   CoreStart,
   DEFAULT_NAV_GROUPS,
   Plugin,
-} from '../../../src/core/public';
+} from 'opensearch-dashboards/public';
 import {
   MlCommonsPluginPluginSetup,
   MlCommonsPluginPluginStart,

@@ -5,7 +5,7 @@
 
 import React from 'react';
 import userEvent from '@testing-library/user-event';
-import { applicationServiceMock } from '../../../../../../src/core/public/mocks';
+import { applicationServiceMock } from 'opensearch-dashboards/public/mocks';
 import { navigationPluginMock } from '../../../../../../src/plugins/navigation/public/mocks';
 
 import { render, screen } from '../../../../test/test_utils';

@@ -7,7 +7,7 @@ import React, { useContext } from 'react';
 import userEvent from '@testing-library/user-event';
 import { render, screen, waitFor } from '../../../test/test_utils';
 import { DataSourceTopNavMenu, DataSourceTopNavMenuProps } from '../data_source_top_nav_menu';
-import { coreMock } from '../../../../../src/core/public/mocks';
+import { coreMock } from 'opensearch-dashboards/public/mocks';
 import { DataSourceContext } from '../../contexts';
 
 function setup(options: Partial<DataSourceTopNavMenuProps> = {}) {

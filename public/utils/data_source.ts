@@ -4,9 +4,9 @@
  */
 import semver from 'semver';
 
+import type { SavedObject } from 'opensearch-dashboards/public';
 import { DataSourceOption } from '../contexts';
 import pluginManifest from '../../opensearch_dashboards.json';
-import type { SavedObject } from '../../../../src/core/public';
 import type { DataSourceAttributes } from '../../../../src/plugins/data_source/common/data_sources';
 
 export const DATA_SOURCE_FETCHING_ID = Symbol('DATA_SOURCE_FETCHING_ID');

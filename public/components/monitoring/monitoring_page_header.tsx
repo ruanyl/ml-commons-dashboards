@@ -8,9 +8,9 @@ import { i18n } from '@osd/i18n';
 
 import type { ChromeBreadcrumb } from 'opensearch-dashboards/public';
 
+import { ApplicationStart } from 'opensearch-dashboards/public';
 import { RefreshInterval } from '../common/refresh_interval';
 import { NavigationPublicPluginStart } from '../../../../../src/plugins/navigation/public';
-import { ApplicationStart } from '../../../../../src/core/public';
 
 export interface MonitoringPageHeaderProps {
   navigation: NavigationPublicPluginStart;

@@ -6,7 +6,7 @@
 import { useEffect } from 'react';
 import { useLocation, matchPath } from 'react-router-dom';
 
-import { ChromeBreadcrumb, CoreStart } from '../../../../src/core/public';
+import { ChromeBreadcrumb, CoreStart } from 'opensearch-dashboards/public';
 import { ROUTES } from '../../common/router';
 import { PLUGIN_NAME } from '../../common';
 

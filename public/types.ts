@@ -4,9 +4,9 @@
  */
 
 import { History } from 'history';
+import { AppMountParameters, CoreStart } from 'opensearch-dashboards/public';
 import { DataPublicPluginStart } from '../../../src/plugins/data/public';
 import { NavigationPublicPluginStart } from '../../../src/plugins/navigation/public';
-import { AppMountParameters, CoreStart } from '../../../src/core/public';
 import type { DataSourceManagementPluginSetup } from '../../../src/plugins/data_source_management/public';
 import type { DataSourcePluginSetup } from '../../../src/plugins/data_source/public';
 

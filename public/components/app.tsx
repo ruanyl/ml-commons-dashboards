@@ -8,15 +8,15 @@ import { I18nProvider } from '@osd/i18n/react';
 import { Redirect, Route, Switch } from 'react-router-dom';
 import { EuiPage, EuiPageBody } from '@elastic/eui';
 import { useObservable } from 'react-use';
-import { ROUTES } from '../../common/router';
-import { routerPaths } from '../../common/router_paths';
-
 import {
   CoreStart,
   IUiSettingsClient,
   MountPoint,
   SavedObjectsStart,
-} from '../../../../src/core/public';
+} from 'opensearch-dashboards/public';
+import { ROUTES } from '../../common/router';
+import { routerPaths } from '../../common/router_paths';
+
 import { NavigationPublicPluginStart } from '../../../../src/plugins/navigation/public';
 import { DataPublicPluginStart } from '../../../../src/plugins/data/public';
 import type { DataSourceManagementPluginSetup } from '../../../../src/plugins/data_source_management/public';

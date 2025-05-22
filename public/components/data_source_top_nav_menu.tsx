@@ -5,7 +5,7 @@
 
 import React, { useMemo, useContext, useCallback } from 'react';
 
-import type { CoreStart, MountPoint, SavedObjectsStart } from '../../../../src/core/public';
+import type { CoreStart, MountPoint, SavedObjectsStart } from 'opensearch-dashboards/public';
 import type {
   DataSourceManagementPluginSetup,
   DataSourceSelectableConfig,
