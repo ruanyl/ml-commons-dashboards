@@ -9,11 +9,13 @@ import { NavigationPublicPluginStart } from '../../../src/plugins/navigation/pub
 import { AppMountParameters, CoreStart } from '../../../src/core/public';
 import type { DataSourceManagementPluginSetup } from '../../../src/plugins/data_source_management/public';
 import type { DataSourcePluginSetup } from '../../../src/plugins/data_source/public';
+import { SemanticSearchClient } from './semantic_search_client';
 
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
 export interface MlCommonsPluginPluginSetup {}
-// eslint-disable-next-line @typescript-eslint/no-empty-interface
-export interface MlCommonsPluginPluginStart {}
+export interface MlCommonsPluginPluginStart {
+  semanticSearchClient: SemanticSearchClient;
+}
 
 export interface MlCommonsPluginPluginSetupDependencies {
   dataSource?: DataSourcePluginSetup;

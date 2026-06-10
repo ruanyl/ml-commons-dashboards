@@ -19,11 +19,12 @@ import {
   MlCommonsPluginPluginSetupDependencies,
 } from './types';
 import { PLUGIN_NAME, PLUGIN_ID } from '../common';
+import { SemanticSearchClient } from './semantic_search_client';
 
 export class MlCommonsPluginPlugin
   implements Plugin<MlCommonsPluginPluginSetup, MlCommonsPluginPluginStart> {
   public setup(
-    core: CoreSetup<AppPluginStartDependencies, AppPluginStartDependencies>,
+    core: CoreSetup<AppPluginStartDependencies, MlCommonsPluginPluginStart>,
     { dataSource, dataSourceManagement }: MlCommonsPluginPluginSetupDependencies
   ): MlCommonsPluginPluginSetup {
     // Register an application into the side navigation menu
@@ -79,7 +80,9 @@ export class MlCommonsPluginPlugin
   }
 
   public start(core: CoreStart): MlCommonsPluginPluginStart {
-    return {};
+    return {
+      semanticSearchClient: new SemanticSearchClient(),
+    };
   }
 
   public stop() {}
